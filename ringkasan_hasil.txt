@@ -1,0 +1,29 @@
+RINGKASAN HASIL REGRESI LINEAR BERGANDA
+=======================================
+
+Nama        : Nazril Ilham Kakame
+NIM         : F5512510026
+Kelas       : Teknik Informatika A
+Mata Kuliah : Statistika dan Probabilitas
+
+Jumlah data     : 4177
+Data training   : 3342
+Data testing    : 835
+
+Koefisien Regresi:
+Konstanta : 5.243155
+Length : -0.201290
+Diameter : 11.123665
+Height : 10.446020
+Whole weight : 8.932016
+Shucked weight : -20.256584
+Viscera weight : -9.558235
+Shell weight : 8.792229
+Sex_I : -0.719096
+Sex_M : 0.103289
+
+Evaluasi Model:
+MAE      : 1.594751
+MSE      : 4.897028
+RMSE     : 2.212923
+R2 Score : 0.547751
